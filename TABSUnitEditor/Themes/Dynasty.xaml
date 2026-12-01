@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="TjBackground" Color="#0F1218"/>
+    <SolidColorBrush x:Key="TjSurface" Color="#171D29"/>
+    <SolidColorBrush x:Key="TjSurfaceAlt" Color="#1F2839"/>
+    <SolidColorBrush x:Key="TjText" Color="#EDF1F8"/>
+    <SolidColorBrush x:Key="TjMuted" Color="#A2AEC2"/>
+    <SolidColorBrush x:Key="TjAccent" Color="#5EA9FF"/>
+    <SolidColorBrush x:Key="TjAccentHover" Color="#7DBAFF"/>
+    <SolidColorBrush x:Key="TjOnAccent" Color="#04101F"/>
+    <SolidColorBrush x:Key="TjBorder" Color="#33415C"/>
+    <SolidColorBrush x:Key="TjSelection" Color="#274A73"/>
+</ResourceDictionary>
